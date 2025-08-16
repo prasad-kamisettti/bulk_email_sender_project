@@ -1,4 +1,4 @@
-# Bulk Email Sender with SendGrid
+# Bulk Email Sender Project with SendGrid 
 
 A Python-based **bulk email sender** that uses the **SendGrid API** to deliver personalized emails to multiple recipients from a CSV file.
 
